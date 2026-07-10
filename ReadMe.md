@@ -59,7 +59,8 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 This project uses the **RADIal** dataset from Valeo AI.
 
 - Official code/project page: https://github.com/valeoai/RADIal
-- Official dataset download folder: https://drive.google.com/drive/folders/1R0mIejMU37e_KfJcO3PDH5WCc24UmBol
+- Official download instructions: https://github.com/valeoai/RADIal#download-instructions
+- Official dataset download folder, hosted online by the RADIal maintainers: https://drive.google.com/drive/folders/1R0mIejMU37e_KfJcO3PDH5WCc24UmBol
 
 Download the ready-to-use dataset and place it at:
 
