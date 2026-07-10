@@ -1,0 +1,32 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local runtime artifacts
+runs/
+outputs/
+*.log
+
+# RADIal dataset bulk data is too large for GitHub.
+# Keep small metadata files and the local restore instructions.
+data/RADIal/*
+!data/RADIal/README.md
+!data/RADIal/labels.csv
+!data/RADIal/labels_CVPR.csv
+
+# Common large generated data
+*.npy
+*.npz
+*.bin
+*.h5
+*.hdf5
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
