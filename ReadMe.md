@@ -1,6 +1,8 @@
-# RadarVision FFTRadNet GUI
+# RadarVision
 
-## PyQt6 Desktop Application for RADIal Radar Object Detection, Visualization, and CUDA Inference
+Inspect FFTRadNet detections beside camera overlays, radar heatmaps and range profiles from the RADIal dataset.
+
+[Preview](#application-preview) · [Dataset](#dataset-download) · [Windows setup](#installation-on-a-new-windows-pc)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%20Inference-ee4c2c?style=flat-square&logo=pytorch)
@@ -8,16 +10,6 @@
 ![Dataset](https://img.shields.io/badge/Dataset-RADIal-2f80ed?style=flat-square)
 ![Model](https://img.shields.io/badge/Model-FFTRadNet%20%2F%20SwinTransformer-6f42c1?style=flat-square)
 ![Git LFS](https://img.shields.io/badge/Git%20LFS-Model%20Checkpoint-orange?style=flat-square)
-
-**RadarVision FFTRadNet GUI** is a Windows-focused desktop radar-perception application built around a trained FFTRadNet-style model for the RADIal autonomous-driving dataset. It provides a PyQt6 interface for loading model configs, checkpoints, and dataset folders, then running frame-by-frame radar inference with camera overlays, radar heatmaps, CFAR range-profile peaks, detection tables, tracking IDs, and saved run outputs.
-
-This repository is the cleaned and GitHub-ready version of the latest local project folder:
-
-```text
-D:\personal projects\sir sammak ai radar\project_v1
-```
-
-The repository includes the application source code, model/config loading logic, dataset reader, visualization helpers, PyQt6 GUI, label metadata, project documentation, screenshot preview, and the trained checkpoint through Git LFS. The full RADIal dataset is not committed because the local processed dataset copy is approximately 142 GB and belongs in external dataset storage, not normal GitHub history.
 
 ![RadarVision FFTRadNet GUI](assets/screenshots/main_window.png)
 
@@ -141,7 +133,7 @@ The preview image is included at:
 assets/screenshots/main_window.png
 ```
 
-The original automated Qt screenshot rendered missing-font boxes in the GitHub README capture environment, so the project now uses a clean readable preview graphic for documentation. The actual GUI source still uses normal English labels in `src/gui/app.py`.
+This illustration shows the layout. See `src/gui/app.py` for the live controls.
 
 ---
 
@@ -230,7 +222,7 @@ GUI Dashboard and Optional Saved Run Outputs
 ## Repository Contents
 
 ```text
-RadarVision-FFTRadNet-GUI/
+RadarVision/
 |-- main.py
 |-- ReadMe.md
 |-- requirements.txt
@@ -384,16 +376,14 @@ Restart Command Prompt or PowerShell after installing Git or Git LFS.
 
 ```bat
 cd /d "%USERPROFILE%\Desktop"
-git clone https://github.com/danyalwg/RadarVision-FFTRadNet-GUI.git
-cd RadarVision-FFTRadNet-GUI
+git clone https://github.com/danyalwg/RadarVision.git
+cd RadarVision
 git lfs pull
 ```
 
-### 3. Create a Virtual Environment
+### 3. Prepare Python
 
 ```bat
-python -m venv .venv
-.venv\Scripts\activate
 python -m pip install --upgrade pip setuptools wheel
 ```
 
@@ -1076,14 +1066,14 @@ Useful links:
 Current GitHub repository:
 
 ```text
-https://github.com/danyalwg/RadarVision-FFTRadNet-GUI
+https://github.com/danyalwg/RadarVision
 ```
 
 Recommended restore command:
 
 ```bat
-git clone https://github.com/danyalwg/RadarVision-FFTRadNet-GUI.git
-cd RadarVision-FFTRadNet-GUI
+git clone https://github.com/danyalwg/RadarVision.git
+cd RadarVision
 git lfs pull
 python -m pip install -r requirements.txt
 python main.py
